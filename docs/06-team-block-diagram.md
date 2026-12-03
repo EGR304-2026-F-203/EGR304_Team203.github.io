@@ -55,6 +55,10 @@ The project is split into four main parts, with each team member responsible for
 
 The team block diagram shows how the four boards connect through the ribbon cable connectors. Each board uses a PIC18F57Q43 Curiosity Nano to control its part of the system. The diagram also shows the pin assignments and the analog and digital signals used between the boards.
 
+## Board Message Structure
+
+The team decided on using a text-based message structure, with both the microphone (Jojo) and motor/pressure sensor (Ramon) boards sending a value between 0-100 to the central speaker board (Stellan). The central board will then utilize that information to determine what sounds the speaker should make, and will also send a text ON or OFF signal back to the motor board. This structure was decided upon due to both ease-of-implementation and effectiveness.
+
 ## Conclusions and Future Work
 
 The block diagram gives the team a clear layout for how each part of the system will connect and communicate. As the project continues, the diagram can be updated if components, pin assignments, or connections change.
