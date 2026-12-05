@@ -21,6 +21,9 @@ Professor Kevin Nichols<br>
 This is the Super Awesome Products Inc. Team (aka Team 203), and our project is the Multi-Play Cat Toy. This is a cat toy that is exceptionally customizable, allowing for different attachments to support different styles of play. For example, it can have either a feather-wand attachment or a laser-toy attachment. Due to being a singular device, it allows for greater customization and the ability to save space and money for those living in small areas, or those with tight expenses. Behind the scenes, it uses both a microphone and a pressure sensor to control the device operation, and uses a speaker and motor for play functions. The device uses a hub-spoke communication method, with each individual component sending and receiving signals from a central hub.
 
 
+![](image/EGR304Boards.jpg)
+
+
 ## Team Members Datasheet Links
 
 | **Team Member** | **Ind Datasheet Links** |
