@@ -26,7 +26,7 @@ This is the Super Awesome Products Inc. Team (aka Team 203), and our project is 
 
 ## Team Members Datasheet Links
 
-| **Team Member** | **Ind Datasheet Links** |
+| **Team Member** | **Datasheet Links** |
 | --------------- | ----------------------- |
 | Stellan Smith-Rel | [Stellans GitHub](https://ssmithre-hash.github.io/ssmithre-hash_EGR304_F26.github.io/) |
 | Joseph White | [Joseph's GitHub](https://jojow565.github.io/jojow565_EGR304_F26.github.io/) |
