@@ -7,9 +7,9 @@ tags:
 
 ## Introduction
 
-The final electronic prototype of the Multi-Play Cat Toy demonstrated the integration of three custom PCBs responsible for microphone detection, speaker control, pressure sensing, and motor control.
+The final electronic prototype of the Multi-Play Cat Toy demonstrated the integration of three custom PCBs, including successful microphone detection, speaker operation, pressure sensing, and subsystem communication.
 
-Although the primary electronic functions were demonstrated, several hardware, software, and mechanical improvements could be implemented in Version 2.0 to improve reliability, safety, usability, and overall product performance.
+Motor operation was not successfully demonstrated in the final prototype. Version 2.0 would address this limitation while incorporating hardware, software, and mechanical improvements to improve reliability, safety, usability, and overall product performance.
 
 ## Proposed Hardware Improvements
 
@@ -21,6 +21,7 @@ Although the primary electronic functions were demonstrated, several hardware, s
 | Signal quality | Improve filtering, decoupling, and PCB grounding. | Reduce electrical noise and interference. |
 | Connector design | Standardize subsystem connectors and improve pin labeling. | Simplify assembly and troubleshooting. |
 | PCB layout | Improve component placement, test point accessibility, and board dimensions. | Improve manufacturability and maintenance. |
+| Motor functionality | Review and revise the motor driver circuitry, connector assignments, and control interface. | Establish functional motor operation and integration with the central control subsystem. |
 | Motor protection | Evaluate motor current monitoring and obstruction detection. | Improve motor reliability and operational safety. |
 
 ## Proposed Software Improvements
@@ -53,11 +54,12 @@ Proposed mechanical improvements include:
 | Priority | Improvement | Reason |
 |---|---|---|
 | 1 | Product safety and protective enclosure | Protect animals, users, and electronic components. |
-| 2 | Reliable subsystem communication | Improve coordination between the three PCBs. |
-| 3 | Rechargeable power and efficiency | Improve portability and reduce power consumption. |
-| 4 | Interchangeable mechanical attachments | Fulfill a primary objective of the original product concept. |
-| 5 | Adjustable sensitivity and play modes | Improve usability and provide varied interaction. |
-| 6 | Manufacturing and assembly improvements | Reduce assembly complexity and improve maintainability. |
+| 2 | Complete motor functionality | Establish reliable motor operation and communication with the central control subsystem. |
+| 3 | Reliable subsystem communication | Improve coordination between the three PCBs. |
+| 4 | Rechargeable power and efficiency | Improve portability and reduce power consumption. |
+| 5 | Interchangeable mechanical attachments | Fulfill a primary objective of the original product concept. |
+| 6 | Adjustable sensitivity and play modes | Improve usability and provide varied interaction. |
+| 7 | Manufacturing and assembly improvements | Reduce assembly complexity and improve maintainability. |
 
 ## Proposed Verification and Testing
 
@@ -70,14 +72,14 @@ Before Version 2.0 could be considered a complete consumer product, additional t
 | Communication reliability | Evaluate data transmission and recovery from communication failures. |
 | Sound detection | Evaluate microphone sensitivity under different environmental conditions. |
 | Pressure detection | Verify consistent detection of physical interaction. |
-| Motor obstruction | Evaluate motor protection and automatic shutdown behavior. |
+| Motor functionality | Verify motor activation, shutdown, and response to central control commands. |
 | Mechanical durability | Evaluate enclosure strength, stability, and attachment durability. |
 | Operating noise | Measure speaker and motor noise levels. |
 | Supervised animal interaction | Evaluate usability, engagement, and product safety. |
 
 ## Conclusion
 
-The final electronic prototype established a functional foundation for the Multi-Play Cat Toy. Version 2.0 would build upon this foundation by improving hardware efficiency, software reliability, mechanical construction, and product safety.
+The final electronic prototype established a functional foundation for the Multi-Play Cat Toy through successful microphone detection, pressure sensing, speaker operation, and subsystem communication. Version 2.0 would build upon this foundation by completing motor functionality and improving hardware efficiency, software reliability, mechanical construction, and product safety.
 
 The proposed improvements would help transition the project from an integrated electronic prototype toward a complete and reliable consumer product.
 
