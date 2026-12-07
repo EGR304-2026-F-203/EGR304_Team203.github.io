@@ -148,7 +148,7 @@ Our brainstorming process consisted of multiple meetings, both in person and onl
 
 ## Final Design
 
-The team selected the Multi-Play Cat Toy design due to its relative ease of use, ease of development, and potential for customization. The selected design incorporates a motor to drive physical play components, a speaker to provide audio play cues, a microphone to detect sound, and a pressure sensor to detect physical interaction.
+The team selected the Multi-Play Cat Toy design due to its relative ease of use, ease of development, and potential for customization. The selected concept was designed to incorporate a motor to drive physical play components, a speaker to provide audio play cues, a microphone to detect sound, and a pressure sensor to detect physical interaction.
 
 ## Final Design Development
 
@@ -158,7 +158,7 @@ The selected Multi-Play Cat Toy concept provided the foundation for the developm
 |---|---|---|
 | Joseph White | Microphone | Detects sound and communicates relative sound levels to the central control subsystem. |
 | Stellan Smith-Rel | Speaker and Central Control | Provides audio stimulation, receives sensor information, and coordinates subsystem operation. |
-| Ramon Duarte | Pressure Sensor and Motor | Detects physical interaction and provides motor-driven movement. |
+| Ramon Duarte | Pressure Sensor and Motor | Detects physical interaction and communicates pressure sensor information. Motor operation remained incomplete. |
 
 ## Concept-to-Prototype Comparison
 
@@ -167,7 +167,7 @@ The selected Multi-Play Cat Toy concept provided the foundation for the developm
 | Sound activation | Microphone signal conditioning and digital sound level processing | Implemented |
 | Touch activation | Pressure sensor subsystem | Implemented |
 | Audio stimulation | Speaker subsystem | Implemented |
-| Motor-driven play | Motor control subsystem | Implemented |
+| Motor-driven play | Motor control subsystem | Not successfully implemented |
 | Adjustable sensitivity | Adjustable microphone signal conditioning | Implemented |
 | Automated control | Microcontroller-based sensing and communication | Electronic functionality implemented |
 | Interchangeable play attachments | Modular mechanical design concept | Proposed |
@@ -181,7 +181,7 @@ During development, the team established a hub-and-spoke communication architect
 
 The microphone subsystem was designed to transmit a relative sound level ranging from 1 to 100 rather than transmitting the complete audio waveform. This reduced the amount of information required for communication between the subsystems.
 
-The pressure sensor and motor functions were combined into a single subsystem, allowing sensor information and motor control to be managed through one custom PCB.
+The pressure sensor and motor control circuitry were combined into a single custom PCB. Pressure sensor detection and communication were successfully demonstrated, while motor operation remained incomplete.
 
 The final electronic prototype consists of three manufactured, assembled, programmed, and interconnected PCBs.
 
@@ -189,6 +189,6 @@ The final electronic prototype consists of three manufactured, assembled, progra
 
 The original brainstorming process helped the team identify the sensing, control, and output functions required for the Multi-Play Cat Toy.
 
-The final electronic prototype demonstrates the primary electrical functions of the selected concept. Mechanical attachments, enclosure development, rechargeable power, and additional safety features remain opportunities for Version 2.0.
+The final electronic prototype demonstrates successful sound detection, pressure detection, audio playback, and communication between the three custom PCBs. Completing motor operation, mechanical attachments, enclosure development, rechargeable power, and additional safety features remain opportunities for Version 2.0.
 
 The modular subsystem architecture also provides flexibility for future improvements without requiring a complete redesign of the system.
