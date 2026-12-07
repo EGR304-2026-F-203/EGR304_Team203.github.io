@@ -1,14 +1,14 @@
 ---
 title: Home
 tags:
-  - tag1
-  - tag2
+  - Team 203
+  - Multi-Play Cat Toy
 ---
 
 <center>
 <font size="8">Super Awesome Products Inc.<br>
 <font size="5">Team 203<br>
-**Submission: 10, 22, 2026**<br>
+**Final Submission: December 7, 2026**<br>
 Fall 2026<br>
 <font size="4">Arizona State University<br>
 **EGR 304**<br>
@@ -18,10 +18,20 @@ Professor Kevin Nichols<br>
 </center>
 
 ## Team Introduction
-This is the Super Awesome Products Inc. Team (aka Team 203), and our project is the Multi-Play Cat Toy. This is a cat toy that is exceptionally customizable, allowing for different attachments to support different styles of play. For example, it can have either a feather-wand attachment or a laser-toy attachment. Due to being a singular device, it allows for greater customization and the ability to save space and money for those living in small areas, or those with tight expenses. Behind the scenes, it uses both a microphone and a pressure sensor to control the device operation, and uses a speaker and motor for play functions. The device uses a hub-spoke communication method, with each individual component sending and receiving signals from a central hub.
+This is the Super Awesome Products Inc. Team (Team 203), and our project is the Multi-Play Cat Toy. The product is designed to support interchangeable attachments, such as a feather wand or laser toy, providing different styles of play while reducing the space and cost associated with multiple individual cat toys.
+
+The final electronic prototype uses a microphone and pressure sensor to detect activity, while a speaker and motor provide interactive play functions.
+
+The system uses a hub-and-spoke communication architecture, with Stellan's speaker subsystem operating as the central control hub. Joseph's microphone subsystem transmits a relative sound level ranging from 1 to 100. Ramon's subsystem provides pressure sensor information and receives motor control commands from Stellan's subsystem.
+
+The three custom PCBs were manufactured, assembled, programmed, and integrated during final system testing.
 
 
-![](image/EGR304Boards.jpg)
+## Final Team Prototype
+
+![Team 203 Integrated Electronic Prototype](image/EGR304Boards.jpg)
+
+*Figure 1. Final assembled and interconnected microphone, speaker, and pressure sensor/motor subsystems.*
 
 
 ## Team Members Datasheet Links
