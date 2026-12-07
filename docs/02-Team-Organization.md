@@ -35,6 +35,6 @@ Each team member maintained an individual engineering datasheet, while the share
 
 During the final stages of the project, the team focused on integrating the three individual subsystems and establishing communication between the custom PCBs.
 
-Joseph's microphone subsystem transmitted relative sound levels to Stellan's central control subsystem. Ramon's subsystem provided pressure sensor information and received motor control commands from the central control subsystem.
+Joseph's microphone subsystem successfully transmitted relative sound levels to Stellan's central control subsystem. Ramon's pressure sensor subsystem also successfully transmitted sensor information, which was displayed through Stellan's PuTTY serial terminal. Motor operation remained incomplete at the conclusion of the project.
 
 This organization allowed each team member to develop and test their individual hardware while contributing to the overall functionality of the Multi-Play Cat Toy.
