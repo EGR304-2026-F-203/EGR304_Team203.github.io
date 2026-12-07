@@ -2,7 +2,7 @@
 title: Design Ideation
 ---
 
-## Intro/overview
+## Introduction and Overview
 
 The goal of this project is to develop an interactive cat toy that keeps cats engaged through movement, chasing, and pouncing behaviors. The design focuses on creating unpredictable and adjustable motion so the toy remains interesting during repeated use while also being safe and easy for the owner to operate.
 
@@ -10,7 +10,7 @@ The primary audience for the product is cat owners who want a way to provide the
 
 ## Generating Ideas
 
-For each user need and product requirement, brainstorm 5 different product features that could be used to satisfy that requirement.
+The team brainstormed five potential product features for each selected user need and product requirement.
 
 |                   requirement / need | feature | detail |
 | -----------------------------------: | :-----: | :----- |
@@ -26,7 +26,7 @@ For each user need and product requirement, brainstorm 5 different product featu
 | The device allows the level of stimulation to be adjusted. | pressure-sensor | the device can change stimulation based on pressure input |
 | The device is easy for the owner to set up. | instruction manual | the device comes with a detailed instruction manual regarding set up |
 | The device is easy for the owner to set up. | non-slip feet | the device will not slip when placed on hard surfaces |
-| The device is easy for the owner to set up.. | light weight | the device will be easy to pick up and carry |
+| The device is easy for the owner to set up. | light weight | the device will be easy to pick up and carry |
 | The device is easy for the owner to set up. | handle | the device will be easy to pick up and carry |
 | The device is easy for the owner to set up. | intuitive controls | the device will respond in a notable way when interacted with |
 | The device can be customized for different play preferences. | swappable play items | the device will have mechanisms allowing the play item to be swapped |
@@ -34,7 +34,7 @@ For each user need and product requirement, brainstorm 5 different product featu
 | The device can be customized for different play preferences. | swappable sounds | the device will have mechanisms allowing any sounds emitted to be changed |
 | The device can be customized for different play preferences. | interchangeable structural attachments | the device will be able to attach to different surfaces |
 | The device can be customized for different play preferences. | Bluetooth customization | the device will be able to be customized through Bluetooth |
-| The device is safe to operate around cats. | cat=friendly materials | the device will be composed of non-toxic materials |
+| The device is safe to operate around cats. | cat-friendly materials | the device will be composed of non-toxic materials |
 | The device is safe to operate around cats. | easy-release mechanisms | the device will be designed so cats can free themselves if caught |
 | The device is safe to operate around cats. | warning light | the device will light up if unsafe conditions occur |
 | The device is safe to operate around cats. | phone notification | the device will send a notification if stuck |
@@ -115,7 +115,7 @@ For each user need and product requirement, brainstorm 5 different product featu
 | The device accommodates cats with different activity levels. | sensitivity adjustment | the owner can change how much cat interaction is required to trigger the device |
 | The device accommodates cats with different activity levels. | progressive intensity | the device begins with low activity and gradually increases stimulation during play |
 
-## Step Three
+## Sorting and Categorizing Ideas
 Initial Sorting of Ideas
 ![](image/Brainstorm_1.1.png)
 ![](image/Brainstorm_1.2.png)
@@ -125,7 +125,7 @@ Product Concept Bins
 ![](image/Brainstorm_2.1.png)
 ![](image/Brainstorm_2.2.png)
 ![](image/Brainstorm_2.3.png)
-## Step Four
+## Product Design Concepts
 Concept #1: Multi-Play Cat Toy
 ![](image/design_ideation_productdesign.png)
 
@@ -142,10 +142,53 @@ Concept #2: Wall-Mounted Rotating Cat Toy
 
 Concept #3: Autonomous Interactive Cat Station
 ![](image/Concept%203%20image.png)
-## Step Five 
+## Team Brainstorming Process 
 
-Our brainstorm session was not a single session, but rather multiple meeting both in-person and online. All members of the group participated in these sessions. When we met, we first chose a list of needs that we felt were amongst the most important, referring to our previous ranking as a guide. Then, we began to create ideas to meet these needs, taking into account a combination of self-polled ideas, online requests, and currently available products. When generating ideas, we first considered general ideas, then began to build on those, typically by creating more detailed ideas that could be considered "small-scale" solutions that could be put together to address a broader idea. After generating the list of ideas, we ranked them into several main categories that described them. While some could arguably be in multiple, we chose to only have them in a single category. After this was complete, we began to generate concepts, working off the general ideas first, then applying the "small-scale" ideas to build onto them. The final concepts, while similar, are notably distinct in their function.
+Our brainstorming process consisted of multiple meetings, both in person and online. All members of the group participated in these sessions. When we met, we first chose a list of needs that we felt were among the most important, referring to our previous ranking as a guide. We then began to create ideas to meet these needs, taking into account a combination of team-generated ideas, online requests, and currently available products. When generating ideas, we first considered general concepts and then developed more detailed ideas that could be combined to address broader requirements. After generating the list of ideas, we organized them into several main categories. While some ideas could fit into multiple categories, we chose to assign each to a single category. We then generated product concepts by combining general ideas with smaller-scale solutions. The final concepts, while similar, were distinct in their functionality.
 
 ## Final Design
 
-In the end, we chose to go with the Multi-Play Cat Toy Design, due to it's relative ease of use, ease of design, and potential for modification. Our final design will include a motor to drive physical play components, a speaker to add audio play cues, a microphone to allow for remote operation, and a pressure sensor to activate and deactivate the device.
+The team selected the Multi-Play Cat Toy design due to its relative ease of use, ease of development, and potential for customization. The selected design incorporates a motor to drive physical play components, a speaker to provide audio play cues, a microphone to detect sound, and a pressure sensor to detect physical interaction.
+
+## Final Design Development
+
+The selected Multi-Play Cat Toy concept provided the foundation for the development of the team's three electronic subsystems.
+
+| Team Member | Subsystem | Contribution to Selected Design |
+|---|---|---|
+| Joseph White | Microphone | Detects sound and communicates relative sound levels to the central control subsystem. |
+| Stellan Smith-Rel | Speaker and Central Control | Provides audio stimulation, receives sensor information, and coordinates subsystem operation. |
+| Ramon Duarte | Pressure Sensor and Motor | Detects physical interaction and provides motor-driven movement. |
+
+## Concept-to-Prototype Comparison
+
+| Original Design Feature | Final Prototype Implementation | Status |
+|---|---|---|
+| Sound activation | Microphone signal conditioning and digital sound level processing | Implemented |
+| Touch activation | Pressure sensor subsystem | Implemented |
+| Audio stimulation | Speaker subsystem | Implemented |
+| Motor-driven play | Motor control subsystem | Implemented |
+| Adjustable sensitivity | Adjustable microphone signal conditioning | Implemented |
+| Automated control | Microcontroller-based sensing and communication | Electronic functionality implemented |
+| Interchangeable play attachments | Modular mechanical design concept | Proposed |
+| Rechargeable power | External power supplies and voltage regulation | Requires further development |
+| Protective enclosure | Original mechanical design concept | Requires further development |
+| Automated safety mechanisms | Sensor-based control capabilities | Requires further testing |
+
+## Final Design Changes
+
+During development, the team established a hub-and-spoke communication architecture, with the speaker subsystem serving as the central control hub.
+
+The microphone subsystem was designed to transmit a relative sound level ranging from 1 to 100 rather than transmitting the complete audio waveform. This reduced the amount of information required for communication between the subsystems.
+
+The pressure sensor and motor functions were combined into a single subsystem, allowing sensor information and motor control to be managed through one custom PCB.
+
+The final electronic prototype consists of three manufactured, assembled, programmed, and interconnected PCBs.
+
+## Design Ideation Reflection
+
+The original brainstorming process helped the team identify the sensing, control, and output functions required for the Multi-Play Cat Toy.
+
+The final electronic prototype demonstrates the primary electrical functions of the selected concept. Mechanical attachments, enclosure development, rechargeable power, and additional safety features remain opportunities for Version 2.0.
+
+The modular subsystem architecture also provides flexibility for future improvements without requiring a complete redesign of the system.
