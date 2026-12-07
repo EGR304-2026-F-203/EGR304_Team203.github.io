@@ -1,7 +1,20 @@
-site_name: EGR304 Team 203 Report 
+site_name: EGR304 Team 203 Report
 site_url: https://egr304-2026-f-203.github.io/EGR304_Team203.github.io/
-repo_url: https://github.com/egr304-2026-f-203/EGR304_Team203.github.io
+repo_url: https://github.com/EGR304-2026-F-203/EGR304_Team203.github.io
 edit_uri: edit/main/docs/
+
+nav:
+  - Home: index.md
+  - 02 Organization: 02-Team-Organization/
+  - 03 User Needs: 03-User-Needs-and Benchmarking/
+  - 04 Requirements: 04-Product-Requirements/
+  - 05 Ideation: 05-design-ideation/
+  - 06 Block Diagram: 06-team-block-diagram/
+  - 07 Version 2.0: 07-Version-2.0/index.md
+  - 08 Lessons: 08-Lessons-Learned/index.md
+  - 09 Recommendations: 09-Recommendations-for-Future-Students/index.md
+  - Appendix: Appendix/
+
 theme:
   name: material
   custom_dir: custom_theme/
@@ -16,20 +29,17 @@ theme:
   features:
     - navigation.tabs
     - navigation.tabs.sticky
-    - toc.follow    
+    - toc.follow
     - navigation.top
     - navigation.path
     - navigation.indexes
     - navigation.prune
     - content.action.edit
     - navigation.footer
-#    - navigation.sections
-#    - navigation.expand
-#    - navigation.instant # doesn't work that well
 
 markdown_extensions:
-  - attr_list #add attributes using curly brackets to images, see https://squidfunk.github.io/mkdocs-material/reference/images/
-  - md_in_html # see https://squidfunk.github.io/mkdocs-material/reference/images/
+  - attr_list
+  - md_in_html
   - footnotes
   - pymdownx.arithmatex:
       generic: true
@@ -44,23 +54,22 @@ draft_docs: |
   **/*_unpublished.md
   **/*_draft.md
   **/*_draft**
-  
+
 plugins:
   - search
-  - glightbox # allow resize images, see https://squidfunk.github.io/mkdocs-material/reference/images/
+  - glightbox
 
 extra_css:
-  - stylesheets/extra.css  
+  - stylesheets/extra.css
 
 extra_javascript:
- - javascripts/mathjax.js
- - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
-    
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
 not_in_nav: |
   static
-  
+
 copyright: "Copyright &copy; 2026 Super Awesome Products Inc."
 
 extra:
   generator: false
-  
