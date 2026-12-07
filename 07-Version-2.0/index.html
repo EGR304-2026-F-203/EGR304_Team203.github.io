@@ -26,7 +26,7 @@
 
     
       
-        <title>Index - EGR304 Team 203 Report</title>
+        <title>Version 2.0 - EGR304 Team 203 Report</title>
       
     
     
@@ -89,6 +89,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#introduction" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -120,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Index
+              Version 2.0
             
           </span>
         </div>
@@ -777,6 +782,77 @@
   
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introduction
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-hardware-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed Hardware Improvements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-software-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed Software Improvements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-mechanical-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed Mechanical Improvements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#version-20-development-priorities" class="md-nav__link">
+    <span class="md-ellipsis">
+      Version 2.0 Development Priorities
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-verification-and-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed Verification and Testing
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conclusion
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -798,7 +874,206 @@
   
 
 
-  <h1>Index</h1>
+  <h1>Version 2.0</h1>
+
+<h2 id="introduction">Introduction</h2>
+<p>The final electronic prototype of the Multi-Play Cat Toy demonstrated the integration of three custom PCBs responsible for microphone detection, speaker control, pressure sensing, and motor control.</p>
+<p>Although the primary electronic functions were demonstrated, several hardware, software, and mechanical improvements could be implemented in Version 2.0 to improve reliability, safety, usability, and overall product performance.</p>
+<h2 id="proposed-hardware-improvements">Proposed Hardware Improvements</h2>
+<table>
+<thead>
+<tr>
+<th>Improvement</th>
+<th>Proposed Design Change</th>
+<th>Expected Benefit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Power efficiency</td>
+<td>Evaluate switching voltage regulators instead of linear regulators where appropriate.</td>
+<td>Reduce heat generation and improve power efficiency.</td>
+</tr>
+<tr>
+<td>Rechargeable power</td>
+<td>Incorporate a rechargeable battery and appropriate charging and protection circuitry.</td>
+<td>Allow operation without an external power adapter.</td>
+</tr>
+<tr>
+<td>Microphone sensitivity</td>
+<td>Separate microphone gain and reference voltage adjustments.</td>
+<td>Improve sound detection and calibration.</td>
+</tr>
+<tr>
+<td>Signal quality</td>
+<td>Improve filtering, decoupling, and PCB grounding.</td>
+<td>Reduce electrical noise and interference.</td>
+</tr>
+<tr>
+<td>Connector design</td>
+<td>Standardize subsystem connectors and improve pin labeling.</td>
+<td>Simplify assembly and troubleshooting.</td>
+</tr>
+<tr>
+<td>PCB layout</td>
+<td>Improve component placement, test point accessibility, and board dimensions.</td>
+<td>Improve manufacturability and maintenance.</td>
+</tr>
+<tr>
+<td>Motor protection</td>
+<td>Evaluate motor current monitoring and obstruction detection.</td>
+<td>Improve motor reliability and operational safety.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="proposed-software-improvements">Proposed Software Improvements</h2>
+<table>
+<thead>
+<tr>
+<th>Improvement</th>
+<th>Proposed Design Change</th>
+<th>Expected Benefit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standardized communication</td>
+<td>Establish a consistent message format across all three subsystems.</td>
+<td>Improve compatibility and simplify firmware development.</td>
+</tr>
+<tr>
+<td>Communication error handling</td>
+<td>Add message validation and communication timeout handling.</td>
+<td>Improve system reliability.</td>
+</tr>
+<tr>
+<td>Adjustable sensitivity</td>
+<td>Implement configurable sound and pressure detection thresholds.</td>
+<td>Allow operation in different environments.</td>
+</tr>
+<tr>
+<td>Multiple play modes</td>
+<td>Develop selectable speaker and motor operating sequences.</td>
+<td>Provide more varied interaction.</td>
+</tr>
+<tr>
+<td>Automatic shutoff</td>
+<td>Implement inactivity timers and automatic shutdown conditions.</td>
+<td>Reduce unnecessary operation and power consumption.</td>
+</tr>
+<tr>
+<td>Diagnostic functions</td>
+<td>Add subsystem status messages and fault indicators.</td>
+<td>Simplify testing and troubleshooting.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="proposed-mechanical-improvements">Proposed Mechanical Improvements</h2>
+<p>The final project focused primarily on developing and integrating the electronic subsystems. Version 2.0 would expand the original mechanical design concept into a complete product enclosure.</p>
+<p>Proposed mechanical improvements include:</p>
+<ul>
+<li>Develop a protective enclosure for the three electronic subsystems.</li>
+<li>Incorporate interchangeable play attachments.</li>
+<li>Improve product stability during operation.</li>
+<li>Provide access to replaceable and serviceable components.</li>
+<li>Protect electrical wiring and moving components from animal interaction.</li>
+<li>Incorporate ventilation where necessary.</li>
+<li>Evaluate attachment durability and entanglement risks.</li>
+</ul>
+<h2 id="version-20-development-priorities">Version 2.0 Development Priorities</h2>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Improvement</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Product safety and protective enclosure</td>
+<td>Protect animals, users, and electronic components.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Reliable subsystem communication</td>
+<td>Improve coordination between the three PCBs.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Rechargeable power and efficiency</td>
+<td>Improve portability and reduce power consumption.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Interchangeable mechanical attachments</td>
+<td>Fulfill a primary objective of the original product concept.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Adjustable sensitivity and play modes</td>
+<td>Improve usability and provide varied interaction.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Manufacturing and assembly improvements</td>
+<td>Reduce assembly complexity and improve maintainability.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="proposed-verification-and-testing">Proposed Verification and Testing</h2>
+<p>Before Version 2.0 could be considered a complete consumer product, additional testing would be required.</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Power consumption</td>
+<td>Measure actual current consumption and battery runtime.</td>
+</tr>
+<tr>
+<td>Thermal testing</td>
+<td>Verify acceptable operating temperatures.</td>
+</tr>
+<tr>
+<td>Communication reliability</td>
+<td>Evaluate data transmission and recovery from communication failures.</td>
+</tr>
+<tr>
+<td>Sound detection</td>
+<td>Evaluate microphone sensitivity under different environmental conditions.</td>
+</tr>
+<tr>
+<td>Pressure detection</td>
+<td>Verify consistent detection of physical interaction.</td>
+</tr>
+<tr>
+<td>Motor obstruction</td>
+<td>Evaluate motor protection and automatic shutdown behavior.</td>
+</tr>
+<tr>
+<td>Mechanical durability</td>
+<td>Evaluate enclosure strength, stability, and attachment durability.</td>
+</tr>
+<tr>
+<td>Operating noise</td>
+<td>Measure speaker and motor noise levels.</td>
+</tr>
+<tr>
+<td>Supervised animal interaction</td>
+<td>Evaluate usability, engagement, and product safety.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="conclusion">Conclusion</h2>
+<p>The final electronic prototype established a functional foundation for the Multi-Play Cat Toy. Version 2.0 would build upon this foundation by improving hardware efficiency, software reliability, mechanical construction, and product safety.</p>
+<p>The proposed improvements would help transition the project from an integrated electronic prototype toward a complete and reliable consumer product.</p>
+<p>These improvements represent future development recommendations and were not manufactured or tested during the current project.</p>
 
 
 
@@ -806,7 +1081,8 @@
 
 
 
-
+  
+  
 
 
 
