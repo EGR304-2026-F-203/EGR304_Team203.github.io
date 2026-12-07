@@ -31,6 +31,11 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/08-Lessons-Learned/</loc>
+         <lastmod>2026-12-07</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/09-Recommendations-for-Future-Students/</loc>
          <lastmod>2026-12-07</lastmod>
          <changefreq>daily</changefreq>
