@@ -611,9 +611,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#images" class="md-nav__link">
+  <a href="#team-block-diagram" class="md-nav__link">
     <span class="md-ellipsis">
-      Images
+      Team Block Diagram
     </span>
   </a>
   
@@ -635,21 +635,36 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Board Message Structure">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#microphone-communication-specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      Microphone Communication Specifications
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
-  <a href="#conclusions-and-future-work" class="md-nav__link">
+  <a href="#top-five-software-design-changes" class="md-nav__link">
     <span class="md-ellipsis">
-      Conclusions and Future Work
+      Top Five Software Design Changes
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#external-links" class="md-nav__link">
+  <a href="#conclusions-and-future-work" class="md-nav__link">
     <span class="md-ellipsis">
-      External Links
+      Conclusions and Future Work
     </span>
   </a>
   
@@ -930,9 +945,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#images" class="md-nav__link">
+  <a href="#team-block-diagram" class="md-nav__link">
     <span class="md-ellipsis">
-      Images
+      Team Block Diagram
     </span>
   </a>
   
@@ -954,21 +969,36 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Board Message Structure">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#microphone-communication-specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      Microphone Communication Specifications
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
-  <a href="#conclusions-and-future-work" class="md-nav__link">
+  <a href="#top-five-software-design-changes" class="md-nav__link">
     <span class="md-ellipsis">
-      Conclusions and Future Work
+      Top Five Software Design Changes
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#external-links" class="md-nav__link">
+  <a href="#conclusions-and-future-work" class="md-nav__link">
     <span class="md-ellipsis">
-      External Links
+      Conclusions and Future Work
     </span>
   </a>
   
@@ -1011,20 +1041,21 @@
 <h2 id="introduction">Introduction</h2>
 <p>The team block diagram shows how each team member's part of the project connects and works together. It shows the main components, microcontrollers, connector pin assignments, and the analog and digital signals used between each board.</p>
 <h2 id="system-overview">System Overview</h2>
-<p>The project is split into four main parts, with each team member responsible for a different part of the system:</p>
+<p>The final system consists of three interconnected custom PCBs, with each team member responsible for a different electronic subsystem:</p>
 <ul>
-<li><strong>Stellan:</strong> Speaker</li>
-<li><strong>Jojo:</strong> Microphone</li>
-<li><strong>Ramon:</strong> Motor and Pressure Sensor</li>
+<li><strong>Stellan Smith-Rel:</strong> Speaker and Central Control</li>
+<li><strong>Joseph White:</strong> Microphone and Sound Detection</li>
+<li><strong>Ramon Duarte:</strong> Motor Control and Pressure Sensor</li>
 </ul>
+<p>The system uses a hub-and-spoke communication architecture, with Stellan's speaker subsystem serving as the central control hub. The microphone and pressure sensor subsystems provide sensor information to the central hub, which coordinates the speaker and motor outputs.</p>
 <h3 id="connector-pin-assignments">Connector Pin Assignments</h3>
 <p><strong>Jojo and Stellan Connector</strong></p>
 <table>
 <thead>
 <tr>
 <th style="text-align: center;"><strong>Pin</strong></th>
-<th style="text-align: center;"><strong>From</strong></th>
-<th style="text-align: center;"><strong>To</strong></th>
+<th style="text-align: left;"><strong>From</strong></th>
+<th style="text-align: left;"><strong>To</strong></th>
 <th style="text-align: left;"><strong>Type</strong></th>
 <th style="text-align: left;"><strong>Description</strong></th>
 </tr>
@@ -1032,59 +1063,59 @@
 <tbody>
 <tr>
 <td style="text-align: center;">1</td>
-<td style="text-align: center;">-</td>
-<td style="text-align: center;">-</td>
 <td style="text-align: left;">-</td>
-<td style="text-align: left;">Not used</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">Not used for inter-board communication</td>
 </tr>
 <tr>
 <td style="text-align: center;">2</td>
-<td style="text-align: center;">-</td>
-<td style="text-align: center;">-</td>
 <td style="text-align: left;">-</td>
-<td style="text-align: left;">Not used</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">Not used for inter-board communication</td>
 </tr>
 <tr>
 <td style="text-align: center;">3</td>
-<td style="text-align: center;">Jojo (?)</td>
-<td style="text-align: center;">Stellan (RC3)</td>
-<td style="text-align: left;">0V / 5V Digital</td>
-<td style="text-align: left;">Audio is 1–100</td>
+<td style="text-align: left;">Joseph (RC6 TX)</td>
+<td style="text-align: left;">Stellan (RX)</td>
+<td style="text-align: left;">UART Digital</td>
+<td style="text-align: left;">Relative sound level, 1–100</td>
 </tr>
 <tr>
 <td style="text-align: center;">4</td>
-<td style="text-align: center;">Stellan (RC3)</td>
-<td style="text-align: center;">Jojo (?)</td>
-<td style="text-align: left;">0V / 5V Digital</td>
-<td style="text-align: left;">Microphone ON/OFF</td>
+<td style="text-align: left;">Stellan (TX)</td>
+<td style="text-align: left;">Joseph (RC7 RX)</td>
+<td style="text-align: left;">UART Digital</td>
+<td style="text-align: left;">Receive connection; not required by final microphone firmware</td>
 </tr>
 <tr>
 <td style="text-align: center;">5</td>
-<td style="text-align: center;">-</td>
-<td style="text-align: center;">-</td>
 <td style="text-align: left;">-</td>
-<td style="text-align: left;">Not used</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">Not used for inter-board communication</td>
 </tr>
 <tr>
 <td style="text-align: center;">6</td>
-<td style="text-align: center;">-</td>
-<td style="text-align: center;">-</td>
 <td style="text-align: left;">-</td>
-<td style="text-align: left;">Not used</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">Not used for inter-board communication</td>
 </tr>
 <tr>
 <td style="text-align: center;">7</td>
-<td style="text-align: center;">-</td>
-<td style="text-align: center;">-</td>
 <td style="text-align: left;">-</td>
-<td style="text-align: left;">Not used</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">Not used for inter-board communication</td>
 </tr>
 <tr>
 <td style="text-align: center;">8</td>
-<td style="text-align: center;">Ground</td>
-<td style="text-align: center;">Ground</td>
 <td style="text-align: left;">Ground</td>
 <td style="text-align: left;">Ground</td>
+<td style="text-align: left;">Ground</td>
+<td style="text-align: left;">Common signal reference</td>
 </tr>
 </tbody>
 </table>
@@ -1093,8 +1124,8 @@
 <thead>
 <tr>
 <th style="text-align: center;"><strong>Pin</strong></th>
-<th style="text-align: center;"><strong>From</strong></th>
-<th style="text-align: center;"><strong>To</strong></th>
+<th style="text-align: left;"><strong>From</strong></th>
+<th style="text-align: left;"><strong>To</strong></th>
 <th style="text-align: left;"><strong>Type</strong></th>
 <th style="text-align: left;"><strong>Description</strong></th>
 </tr>
@@ -1102,74 +1133,194 @@
 <tbody>
 <tr>
 <td style="text-align: center;">1</td>
-<td style="text-align: center;">-</td>
-<td style="text-align: center;">-</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">-</td>
 <td style="text-align: left;">-</td>
 <td style="text-align: left;">Not used</td>
 </tr>
 <tr>
 <td style="text-align: center;">2</td>
-<td style="text-align: center;">-</td>
-<td style="text-align: center;">-</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">-</td>
 <td style="text-align: left;">-</td>
 <td style="text-align: left;">Not used</td>
 </tr>
 <tr>
 <td style="text-align: center;">3</td>
-<td style="text-align: center;">Ramon (?)</td>
-<td style="text-align: center;">Stellan (RF1)</td>
-<td style="text-align: left;">0V / 5V Digital</td>
-<td style="text-align: left;">Pressure is 1–100</td>
+<td style="text-align: left;">Ramon (TX)</td>
+<td style="text-align: left;">Stellan (RF1 RX)</td>
+<td style="text-align: left;">UART Digital</td>
+<td style="text-align: left;">Pressure sensor information</td>
 </tr>
 <tr>
 <td style="text-align: center;">4</td>
-<td style="text-align: center;">Stellan (RF0)</td>
-<td style="text-align: center;">Ramon (?)</td>
-<td style="text-align: left;">0V / 5V Digital</td>
-<td style="text-align: left;">Motor ON/OFF</td>
+<td style="text-align: left;">Stellan (RF0 TX)</td>
+<td style="text-align: left;">Ramon (RX)</td>
+<td style="text-align: left;">UART Digital</td>
+<td style="text-align: left;">Motor ON/OFF command</td>
 </tr>
 <tr>
 <td style="text-align: center;">5</td>
-<td style="text-align: center;">-</td>
-<td style="text-align: center;">-</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">-</td>
 <td style="text-align: left;">-</td>
 <td style="text-align: left;">Not used</td>
 </tr>
 <tr>
 <td style="text-align: center;">6</td>
-<td style="text-align: center;">-</td>
-<td style="text-align: center;">-</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">-</td>
 <td style="text-align: left;">-</td>
 <td style="text-align: left;">Not used</td>
 </tr>
 <tr>
 <td style="text-align: center;">7</td>
-<td style="text-align: center;">-</td>
-<td style="text-align: center;">-</td>
+<td style="text-align: left;">-</td>
+<td style="text-align: left;">-</td>
 <td style="text-align: left;">-</td>
 <td style="text-align: left;">Not used</td>
 </tr>
 <tr>
 <td style="text-align: center;">8</td>
-<td style="text-align: center;">Ground</td>
-<td style="text-align: center;">Ground</td>
 <td style="text-align: left;">Ground</td>
 <td style="text-align: left;">Ground</td>
+<td style="text-align: left;">Ground</td>
+<td style="text-align: left;">Common signal reference</td>
 </tr>
 </tbody>
 </table>
-<h2 id="images">Images</h2>
+<h2 id="team-block-diagram">Team Block Diagram</h2>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../image/Team203Diagram.drawio.png" data-desc-position="bottom"><img alt="Block Diagram" src="../image/Team203Diagram.drawio.png"></a></p>
 <p><strong>Figure 1:</strong> Team Block Diagram</p>
 <p><a href="https://github.com/EGR304-2026-F-203/EGR304_Team203.github.io/blob/main/docs/Appendix/Team203Diagram.drawio.xml">Block Diagram</a></p>
 <h2 id="results">Results</h2>
-<p>The team block diagram shows how the four boards connect through the ribbon cable connectors. Each board uses a PIC18F57Q43 Curiosity Nano to control its part of the system. The diagram also shows the pin assignments and the analog and digital signals used between the boards.</p>
+<p>The team block diagram illustrates how the three custom PCBs connect through ribbon cable connectors. Each subsystem uses a PIC18F57Q43 Curiosity Nano microcontroller to perform its assigned functions.</p>
+<p>Analog signals are processed locally within the individual sensing subsystems, while digital communication is used to exchange information between the boards.</p>
+<p>The three PCBs were manufactured, assembled, programmed, and interconnected during final system testing. The integrated prototype demonstrated communication between the subsystems and operation of the primary electronic functions.</p>
 <h2 id="board-message-structure">Board Message Structure</h2>
-<p>The team decided on using a text-based message structure, with both the microphone (Jojo) and motor/pressure sensor (Ramon) boards sending a value between 0-100 to the central speaker board (Stellan). The central board will then utilize that information to determine what sounds the speaker should make, and will also send a text ON or OFF signal back to the motor board. This structure was decided upon due to both ease-of-implementation and effectiveness.</p>
+<p>The original communication plan proposed a text-based message structure. During firmware development, the microphone subsystem implemented a single-byte numeric message to simplify communication with the central control subsystem.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Destination</th>
+<th>Message Content</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microphone</td>
+<td>Central Control</td>
+<td>Numeric value from 1 to 100</td>
+<td>Communicate relative sound level</td>
+</tr>
+<tr>
+<td>Pressure Sensor</td>
+<td>Central Control</td>
+<td>Pressure sensor information</td>
+<td>Communicate physical interaction</td>
+</tr>
+<tr>
+<td>Central Control</td>
+<td>Motor</td>
+<td>ON/OFF command</td>
+<td>Control motor operation</td>
+</tr>
+</tbody>
+</table>
+<h3 id="microphone-communication-specifications">Microphone Communication Specifications</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Configuration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Communication protocol</td>
+<td>UART</td>
+</tr>
+<tr>
+<td>Baud rate</td>
+<td>9600 bps</td>
+</tr>
+<tr>
+<td>Data bits</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Parity</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Stop bits</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Message size</td>
+<td>1 byte</td>
+</tr>
+<tr>
+<td>Minimum sound level</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Maximum sound level</td>
+<td>100</td>
+</tr>
+<tr>
+<td>Message format</td>
+<td>Raw unsigned numeric value</td>
+</tr>
+</tbody>
+</table>
+<p>The microphone subsystem calculates the peak-to-peak amplitude of sampled audio signals and converts the result into a relative sound level between 1 and 100.</p>
+<p>The resulting value is transmitted as a single numeric byte rather than an ASCII text string. This value represents relative sound intensity and is not a calibrated decibel measurement.</p>
+<p>The central control subsystem receives sensor information and coordinates the speaker and motor functions.</p>
+<h2 id="top-five-software-design-changes">Top Five Software Design Changes</h2>
+<table>
+<thead>
+<tr>
+<th>Change</th>
+<th>Description</th>
+<th>Benefit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Centralized system control</td>
+<td>Established the speaker subsystem as the central communication and control hub.</td>
+<td>Simplified coordination between the three subsystems.</td>
+</tr>
+<tr>
+<td>2. Digital microphone processing</td>
+<td>Implemented ADC sampling and peak-to-peak amplitude calculations.</td>
+<td>Allowed the microphone subsystem to quantify relative sound intensity.</td>
+</tr>
+<tr>
+<td>3. Sound level normalization</td>
+<td>Converted microphone amplitude measurements into a range of 1 to 100.</td>
+<td>Provided a consistent range for central control decisions.</td>
+</tr>
+<tr>
+<td>4. Numeric UART messaging</td>
+<td>Implemented single-byte numeric transmission for microphone data instead of text-based messages.</td>
+<td>Reduced communication overhead and simplified data processing.</td>
+</tr>
+<tr>
+<td>5. Subsystem integration</td>
+<td>Integrated sensor information and motor control commands through the central control subsystem.</td>
+<td>Allowed the individual electronic subsystems to operate together.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="conclusions-and-future-work">Conclusions and Future Work</h2>
-<p>The block diagram gives the team a clear layout for how each part of the system will connect and communicate. As the project continues, the diagram can be updated if components, pin assignments, or connections change.</p>
-<h2 id="external-links">External Links</h2>
-<p><a href="https://idealab.asu.edu">Team Block Diagram Link</a></p>
+<p>The team block diagram provided a foundation for subsystem development, connector assignments, and communication planning.</p>
+<p>The final electronic prototype demonstrated the integration of three independently developed custom PCBs using a centralized communication architecture.</p>
+<p>Future improvements should include standardized message formats, communication error detection, communication timeout handling, and additional system-level testing.</p>
+<p>The block diagram should also be maintained as hardware connections and firmware configurations are revised in future product versions.</p>
 <h2 id="references">References</h2>
 <p>Arizona State University, EGR 304. "Team Block Diagram." Embedded Systems Design.</p>
 
