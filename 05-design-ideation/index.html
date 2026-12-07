@@ -1384,7 +1384,7 @@ The various components of this model are downloadable <a href="../Appendix/CatTo
 <h2 id="team-brainstorming-process">Team Brainstorming Process</h2>
 <p>Our brainstorming process consisted of multiple meetings, both in person and online. All members of the group participated in these sessions. When we met, we first chose a list of needs that we felt were among the most important, referring to our previous ranking as a guide. We then began to create ideas to meet these needs, taking into account a combination of team-generated ideas, online requests, and currently available products. When generating ideas, we first considered general concepts and then developed more detailed ideas that could be combined to address broader requirements. After generating the list of ideas, we organized them into several main categories. While some ideas could fit into multiple categories, we chose to assign each to a single category. We then generated product concepts by combining general ideas with smaller-scale solutions. The final concepts, while similar, were distinct in their functionality.</p>
 <h2 id="final-design">Final Design</h2>
-<p>The team selected the Multi-Play Cat Toy design due to its relative ease of use, ease of development, and potential for customization. The selected design incorporates a motor to drive physical play components, a speaker to provide audio play cues, a microphone to detect sound, and a pressure sensor to detect physical interaction.</p>
+<p>The team selected the Multi-Play Cat Toy design due to its relative ease of use, ease of development, and potential for customization. The selected concept was designed to incorporate a motor to drive physical play components, a speaker to provide audio play cues, a microphone to detect sound, and a pressure sensor to detect physical interaction.</p>
 <h2 id="final-design-development">Final Design Development</h2>
 <p>The selected Multi-Play Cat Toy concept provided the foundation for the development of the team's three electronic subsystems.</p>
 <table>
@@ -1409,7 +1409,7 @@ The various components of this model are downloadable <a href="../Appendix/CatTo
 <tr>
 <td>Ramon Duarte</td>
 <td>Pressure Sensor and Motor</td>
-<td>Detects physical interaction and provides motor-driven movement.</td>
+<td>Detects physical interaction and communicates pressure sensor information. Motor operation remained incomplete.</td>
 </tr>
 </tbody>
 </table>
@@ -1441,7 +1441,7 @@ The various components of this model are downloadable <a href="../Appendix/CatTo
 <tr>
 <td>Motor-driven play</td>
 <td>Motor control subsystem</td>
-<td>Implemented</td>
+<td>Not successfully implemented</td>
 </tr>
 <tr>
 <td>Adjustable sensitivity</td>
@@ -1478,11 +1478,11 @@ The various components of this model are downloadable <a href="../Appendix/CatTo
 <h2 id="final-design-changes">Final Design Changes</h2>
 <p>During development, the team established a hub-and-spoke communication architecture, with the speaker subsystem serving as the central control hub.</p>
 <p>The microphone subsystem was designed to transmit a relative sound level ranging from 1 to 100 rather than transmitting the complete audio waveform. This reduced the amount of information required for communication between the subsystems.</p>
-<p>The pressure sensor and motor functions were combined into a single subsystem, allowing sensor information and motor control to be managed through one custom PCB.</p>
+<p>The pressure sensor and motor control circuitry were combined into a single custom PCB. Pressure sensor detection and communication were successfully demonstrated, while motor operation remained incomplete.</p>
 <p>The final electronic prototype consists of three manufactured, assembled, programmed, and interconnected PCBs.</p>
 <h2 id="design-ideation-reflection">Design Ideation Reflection</h2>
 <p>The original brainstorming process helped the team identify the sensing, control, and output functions required for the Multi-Play Cat Toy.</p>
-<p>The final electronic prototype demonstrates the primary electrical functions of the selected concept. Mechanical attachments, enclosure development, rechargeable power, and additional safety features remain opportunities for Version 2.0.</p>
+<p>The final electronic prototype demonstrates successful sound detection, pressure detection, audio playback, and communication between the three custom PCBs. Completing motor operation, mechanical attachments, enclosure development, rechargeable power, and additional safety features remain opportunities for Version 2.0.</p>
 <p>The modular subsystem architecture also provides flexibility for future improvements without requiring a complete redesign of the system.</p>
 
 
